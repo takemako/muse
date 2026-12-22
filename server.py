@@ -14,9 +14,9 @@ logging.basicConfig(
 )
 logger = logging.getLogger("muse-tts")
 
-TTS_KEY = os.environ.get("MUSE_TTS_KEY", "")
-TTS_VOICE = os.environ.get("MUSE_TTS_VOICE", "ja-JP-NanamiNeural")
-TTS_RATE = os.environ.get("MUSE_TTS_RATE", "+0%")
+TTS_KEY = os.environ.get("MUSE_TTS_KEY", "").strip()
+TTS_VOICE = os.environ.get("MUSE_TTS_VOICE", "").strip() or "ja-JP-NanamiNeural"
+TTS_RATE = os.environ.get("MUSE_TTS_RATE", "").strip() or "+0%"
 PORT = int(os.environ.get("PORT", "8020"))
 
 
