@@ -1,0 +1,7 @@
+.venv
+__pycache__
+*.pyc
+key.txt
+start.sh
+smoke.sh
+.DS_Store
